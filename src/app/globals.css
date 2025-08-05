@@ -50,3 +50,9 @@ body {
   background-size: 300% 300%;
   animation: gradient-move 6s ease infinite;
 }
+
+@layer components {
+  .input-field {
+    @apply bg-white dark:bg-gray-800 text-gray-800 dark:text-white border border-gray-300 dark:border-gray-600 rounded-md px-4 py-2;
+  }
+}

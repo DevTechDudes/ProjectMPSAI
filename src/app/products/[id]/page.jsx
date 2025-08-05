@@ -6,17 +6,17 @@ import { useEffect, useState } from "react";
 const dummyProducts = [
   {
     id: "1",
-    title: "Super Rocket",
-    price: 499,
-    description: "Powerful rocket for sky-high celebrations.",
-    image: "/images/rocket.jpg",
+    title: "Flower Pot",
+    price: 50,
+    description: "Powerful and colourfull Flowerpot for sky-high celebrations.",
+    image: "/Products/sparklers.jpg",
   },
   {
     id: "2",
-    title: "Sparklers Pack",
-    price: 199,
-    description: "Bright and safe sparklers for kids and family.",
-    image: "/images/sparklers.jpg",
+    title: "Rocket Crackers",
+    price: 120,
+    description: "Powerful and colourfull rockets for sky-high celebrations.",
+    image: "/Products/100wala.jpg",
   },
 ];
 

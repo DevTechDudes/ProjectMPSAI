@@ -9,11 +9,11 @@ export default function Home() {
   ];
 
   const categories = [
-    { id: 1, name: 'Flowerpots', image: '/Categories/flowerpot.png' },
-    { id: 2, name: 'Sparklers', image: '/Categories/sparklers.png' },
-    { id: 3, name: 'Rockets', image: '/Categories/rockets.png' },
-    { id: 4, name: '100wala', image: '/Categories/100wala.png' },
-    { id: 5, name: 'GroundChakkar', image: '/Categories/ground.png' },
+    { id: 1, name: 'Flowerpots', image: '/Products/flowerpots.jpg' },
+    { id: 2, name: 'Sparklers', image: '/Products/sparklers.jpg' },
+    { id: 3, name: 'Rockets', image: '/Products/rockets.jpg' },
+    { id: 4, name: '100wala', image: '/Products/100wala.jpg' },
+    { id: 5, name: 'GroundChakkar', image: '/Products/GroundChakkar.jpg' },
   ];
 
   return (
@@ -71,7 +71,7 @@ export default function Home() {
             <h4 className="text-2xl font-extrabold">Big Sale 🎉</h4>
             <p className="text-sm opacity-90">Up to 50% Discount on Crackers</p>
           </div>
-          <img src="/bigsale.png" alt="Big Sale" className="w-20 h-20 object-contain drop-shadow-xl" />
+          <img src="/Bigsale.png" alt="Big Sale" className="w-20 h-20 object-contain drop-shadow-xl" />
         </div>
       </div>
 
